@@ -1,5 +1,5 @@
-# Maintained with the pipeline in oceansensing/oceansensing.github.io.
-# Secrets: PIPELINES_SSH_KEY, RIVERS_DEPLOY_KEY.
+# Maintained with the ocean map's pipeline.
+# Secrets: PIPELINES_DEPLOY_KEY, RIVERS_DEPLOY_KEY.
 
 name: Generate
 
@@ -32,10 +32,10 @@ jobs:
       - name: Check out the pipelines
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: oceansensing/oceansensing.github.io
+          repository: truedichotomy/ocean-backend
           ref: main
           path: site
-          ssh-key: ${{ secrets.PIPELINES_SSH_KEY }}
+          ssh-key: ${{ secrets.PIPELINES_DEPLOY_KEY }}
       - name: Check out the rivers
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
