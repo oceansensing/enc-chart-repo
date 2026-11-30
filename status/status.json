@@ -1,0 +1,15 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-11-30T21:05:18Z",
+ "mode": "full",
+ "run": {
+  "id": "46512858319",
+  "url": "https://github.com/oceansensing/enc-chart-repo/actions/runs/46512858319"
+ },
+ "schedule": {
+  "crons": [],
+  "longestGapHours": null
+ },
+ "products": {}
+}
